@@ -1,0 +1,28 @@
+.cart-item {
+    background: white;
+
+    padding: 20px;
+
+    margin-bottom: 15px;
+
+    border-radius: 8px;
+
+    display: flex;
+    align-items: center;
+
+    gap: 15px;
+
+    box-shadow:
+        0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.cart-item-quantity {
+    display: flex;
+    align-items: center;
+
+    gap: 10px;
+}
+
+.cart-item-quantity button {
+    padding: 5px 10px;
+}
